@@ -1,5 +1,7 @@
 # Muzekit Agent Skills
 
+[![Muzekit agents and MCP server: Claude, ChatGPT, Cursor, Codex, Gemini, VS Code and more](.github/images/agents.jpg)](https://muzekit.com/agents)
+
 Skills that let Claude Code, Codex, Cursor, Gemini CLI, OpenClaw and other coding agents add [Muzekit](https://muzekit.com), the white-label image and video editor, to your app, and then run it: build the templates your users start from, match the editor to your brand, render images, PDFs and videos, and go live. Each skill covers one job.
 
 ```bash
