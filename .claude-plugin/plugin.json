@@ -1,0 +1,30 @@
+{
+  "name": "muzekit",
+  "displayName": "Muzekit",
+  "version": "1.0.0",
+  "description": "Add a white-label image and video editor to your app, then build its templates, match it to your brand, render files and go live. Bundles the hosted Muzekit MCP server (OAuth, no API key) and one skill per job: setup, templates, customize, renders, go live and usage analytics.",
+  "author": {
+    "name": "Muzekit",
+    "url": "https://muzekit.com"
+  },
+  "homepage": "https://muzekit.com/agents",
+  "repository": "https://github.com/Muzekit-HQ/muzekit-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "muzekit",
+    "image-editor",
+    "video-editor",
+    "white-label",
+    "design-editor",
+    "embed",
+    "sdk",
+    "templates",
+    "mcp",
+    "saas"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://muzekit.com/docs/mcp",
+  "supportUrl": "https://muzekit.com/support",
+  "privacyPolicyUrl": "https://muzekit.com/privacy",
+  "termsOfServiceUrl": "https://muzekit.com/terms"
+}

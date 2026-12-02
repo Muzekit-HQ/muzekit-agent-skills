@@ -1,0 +1,50 @@
+{
+  "name": "muzekit",
+  "version": "1.0.0",
+  "description": "Add a white-label image and video editor to your app, then build its templates, match it to your brand, render files and go live. Bundles the hosted Muzekit MCP server (OAuth, no API key) and one skill per job: setup, templates, customize, renders, go live and usage analytics.",
+  "author": {
+    "name": "Muzekit",
+    "email": "hi@muzekit.com",
+    "url": "https://muzekit.com"
+  },
+  "homepage": "https://muzekit.com/agents",
+  "repository": "https://github.com/Muzekit-HQ/muzekit-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "muzekit",
+    "image-editor",
+    "video-editor",
+    "white-label",
+    "design-editor",
+    "embed",
+    "sdk",
+    "templates",
+    "mcp",
+    "saas"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Muzekit",
+    "shortDescription": "Image and video editor for your app",
+    "longDescription": "Muzekit is a white-label image and video editor that your product embeds for its own users. These skills let Codex add it to your app for your stack, build the templates your users start from, match the editor to your brand, render images, PDFs and videos through the API, and move everything from Test to Live, through the hosted Muzekit MCP server.",
+    "developerName": "Muzekit",
+    "category": "Design",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://muzekit.com/agents",
+    "supportURL": "https://muzekit.com/support",
+    "privacyPolicyURL": "https://muzekit.com/privacy",
+    "termsOfServiceURL": "https://muzekit.com/terms",
+    "defaultPrompt": [
+      "Add the Muzekit editor to this app on an /editor page",
+      "Add three starter templates from the Muzekit library",
+      "Render this template as a PDF with new values"
+    ],
+    "brandColor": "#2F4FF4",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./logo.png"
+  }
+}

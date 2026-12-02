@@ -1,0 +1,20 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Muzekit Agent Skills",
+  "description": "Agent skills and the hosted MCP server for Muzekit, the white-label image and video editor you embed in your app: setup for every stack, templates, customization, renders and going live.",
+  "folders": [
+    "skills"
+  ],
+  "excludeFolders": [
+    ".github",
+    "scripts",
+    "assets"
+  ],
+  "rules": [
+    "Open editor sessions on the server with POST https://api.muzekit.com/v1/sessions and a secret key; the page mounts the editor with Muzekit.mount and fetchClientSecret.",
+    "Never put a Muzekit secret key (mk_test_, mk_live_) in browser code, a public env variable, a URL, a commit or a chat; the user sets MUZEKIT_SECRET_KEY on the server.",
+    "The MCP server at https://mcp.muzekit.com/mcp signs in with OAuth; secret keys don't work on it.",
+    "Name templates by key in code: the key is the same in Test and Live, the tpl_ id is not.",
+    "Multi-page render modifications need the page on every key: page1@headline."
+  ]
+}
