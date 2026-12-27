@@ -1,6 +1,6 @@
 ---
 name: muzekit-renders
-description: "Get files out of Muzekit: render a template to PNG, JPG, WEBP, AVIF, PDF or video (MP4, WEBM, GIF, MOV) with new values, at other sizes, in batches of up to 100, with AI-written text or images; render every saved design automatically (render on save); and receive the files on the product's server through signed webhooks. Covers parameter keys (page1@headline), queued renders (202), Test watermarks, storing what users design, and checking webhook signatures. Use when: \"render this Muzekit template\", \"export what my users design\", \"make a PDF of every saved design\", \"send renders to our server\", \"verify Muzekit webhooks\", \"my modification is ignored\"."
+description: "Get files out of Muzekit: render a template to PNG, JPG, WEBP, AVIF, PDF or video (MP4, WEBM, GIF, MOV) with new values, at other sizes, in batches of up to 100; render every saved design automatically (render on save); and receive the files on the product's server through signed webhooks. Covers parameter keys (page1@headline), queued renders (202), Test watermarks, storing what users design, and checking webhook signatures. Use when: \"render this Muzekit template\", \"export what my users design\", \"make a PDF of every saved design\", \"send renders to our server\", \"verify Muzekit webhooks\", \"my modification is ignored\"."
 license: MIT
 metadata:
   author: Muzekit
@@ -38,7 +38,7 @@ const render = await res.json(); // render.outputs[].url
 
 Keys that match no parameter don't fail the render: they come back in `warnings`. When a value "is ignored", read `warnings` first; the usual cause is a missing `page1@` prefix.
 
-**AI values:** `"headline.prompt": "A five-word summer sale headline"` writes the text; on an image layer it makes a picture. Add `"<key>.promptMode": "update"` to edit instead of replace. These spend AI credits.
+**AI values:** `"headline.prompt": "A five-word summer sale headline"` writes the text; on an image layer it makes a picture. Add `"<key>.promptMode": "update"` to edit instead of replace. These spend AI credits. The Muzekit connector in Claude doesn't take `.prompt` keys: write the text yourself and send it as the value, and send an image URL for a picture.
 
 ## Waiting
 
